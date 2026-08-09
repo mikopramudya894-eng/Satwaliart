@@ -1,0 +1,74 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cara Langit Menghapus Jejak</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#050506;color:#d8d0c4;font-family:Georgia,serif;overflow-x:hidden}
+.hero{min-height:100vh;display:flex;align-items:center;padding:40px 8%;position:relative;overflow:hidden;background:radial-gradient(circle at 75% 50%,#292724,transparent 22%),#070708}
+.intro{z-index:3;max-width:700px}.eyebrow{font-size:11px;letter-spacing:5px;color:#777;text-transform:uppercase}h1{font-size:clamp(45px,8vw,88px);line-height:.95;font-weight:normal;margin:25px 0;color:#ddd3c5}.subtitle{max-width:560px;color:#888078;line-height:1.9}.open{margin-top:30px;padding:14px 30px;border:1px solid #655f57;background:#0b0b0c;color:#c7bcae;font-family:Georgia;cursor:pointer}.open:hover{background:#cfc2b0;color:#111}
+.door{position:absolute;right:15%;top:50%;transform:translateY(-50%);width:220px;height:370px;border:3px solid #292725;background:#010101;box-shadow:0 0 70px #000;z-index:2}.door:before{content:"";position:absolute;inset:25px;border:1px solid #48433d;background:radial-gradient(circle at 50% 45%,#b8aea0 0 2%,#111 3% 12%,transparent 13%),#020202}.eye{position:absolute;width:55px;height:32px;border:2px solid #777;border-radius:50%;opacity:.55;z-index:4}.eye:after{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:#c5bbac;left:20px;top:8px;box-shadow:0 0 15px #aaa}.e1{top:15%;right:5%}.e2{top:30%;left:6%;transform:scale(.6)}.e3{bottom:15%;right:25%;transform:scale(.45)}.figure{position:absolute;right:31%;bottom:7%;width:18px;height:75px;background:#000;z-index:5}.figure:before{content:"";position:absolute;width:24px;height:24px;border-radius:50%;background:#000;top:-18px;left:-3px}
+.poem-section{min-height:100vh;padding:100px 20px;display:flex;justify-content:center;background:radial-gradient(circle,rgba(100,85,70,.1),transparent 40%),#070708}.paper{width:min(820px,100%);padding:clamp(30px,7vw,70px);background:#b8afa1;color:#211f1c;box-shadow:0 35px 100px #000;transform:translateY(70px);opacity:0;transition:1.4s;position:relative}.paper.show{transform:translateY(0);opacity:1}.paper:before{content:"";position:absolute;inset:12px;border:1px solid #665e54;pointer-events:none}.title{text-align:center;font-size:30px;font-weight:normal;margin:0 0 45px}.poem{white-space:pre-line;font-size:18px;line-height:2.05}.signature{text-align:right;margin-top:45px;color:#574d43;font-style:italic}.end{text-align:center;padding:100px 20px;color:#6d675f;line-height:2;font-style:italic}.back{display:block;margin:25px auto;padding:10px 22px;background:transparent;border:1px solid #444;color:#777;border-radius:30px}.ash{position:fixed;top:-20px;width:2px;height:2px;background:#aaa;opacity:.4;animation:fall linear infinite;z-index:1}@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}@media(max-width:800px){.door{right:-30px;opacity:.4}.hero{padding:35px 7%}}
+</style></head><body>
+<section class="hero"><div class="eye e1"></div><div class="eye e2"></div><div class="eye e3"></div><div class="door"></div><div class="figure"></div><div class="intro"><div class="eyebrow">arsip yang tidak ingin ditemukan</div><h1>Cara Langit<br>Menghapus Jejak</h1><p class="subtitle">Langit tidak pernah menyimpan jejak. Ia hanya menghapusnya perlahan, sampai seseorang lupa apakah ia pernah benar-benar pergi.</p><button class="open" onclick="openPoem()">buka perlahan</button></div></section>
+<section class="poem-section" id="puisi"><article class="paper" id="paper"><h2 class="title">Cara Langit Menghapus Jejak</h2><div class="poem">Kemarin,
+seekor kompas ditemukan
+bunuh diri
+di dalam saku seorang pengembara.
+
+Barangkali
+ia lelah
+dipaksa percaya
+bahwa utara
+selalu lebih benar
+daripada kehilangan.
+
+Pohon-pohon mencabuti
+bayangan mereka sendiri,
+lalu menanamnya
+di punggung angin.
+
+Sejak saat itu,
+tak ada lagi
+yang benar-benar berdiri.
+
+Batu-batu
+belajar bermigrasi.
+
+Sungai
+menolak bermuara.
+
+Dan matahari
+diam-diam
+membatalkan pagi.
+
+Hanya manusia
+yang masih sibuk
+menjahit pagar
+ke tubuhnya sendiri,
+kemudian menyebut luka itu
+sebagai rumah.
+
+Barangkali
+langit terlalu luas
+untuk diwariskan.
+
+Barangkali
+napas memang diciptakan
+agar tak mempunyai pemilik.
+
+Maka biarkan kaki
+kehilangan tanah.
+
+Biarkan nama
+rontok
+seperti kulit ular
+yang lupa
+kepada tubuh lamanya.
+
+Sebab ada sesuatu
+yang tak pernah dapat ditangkap
+oleh tangan mana pun—
+
+ia hanya singgah
+pada dada
+yang berani
+tidak menjadi
+milik siapa-siapa.</div><div class="signature">— dan langit tetap diam.</div></article></section>
+<div class="end">mungkin tidak semua yang hilang<br>sedang mencari jalan untuk kembali.<br><br>beberapa hal memang diciptakan<br>hanya untuk menjadi jejak<br>sebelum akhirnya dihapus langit.<br><br>◉<button class="back" onclick="window.scrollTo({top:0,behavior:'smooth'})">kembali ke awal</button></div>
+<script>for(let i=0;i<70;i++){let a=document.createElement("span");a.className="ash";a.style.left=Math.random()*100+"vw";a.style.animationDuration=(3+Math.random()*8)+"s";a.style.animationDelay=Math.random()*5+"s";document.body.appendChild(a)}function openPoem(){document.getElementById("paper").classList.add("show");document.getElementById("puisi").scrollIntoView({behavior:"smooth"})}</script></body></html>
